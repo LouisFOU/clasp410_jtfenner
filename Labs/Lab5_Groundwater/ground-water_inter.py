@@ -1,4 +1,5 @@
 print(f'Becca says hi :)')
+print(f'Louis says hi :)')
 
 import numpy as np
 import matplotlib.pyplot as plt
