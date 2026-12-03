@@ -304,7 +304,8 @@ ax.plot(traj[0,0], traj[0, 1], label = 'Start',
         linestyle = 'None', marker = '*', ms = 10 )
 well_poly = Polygon([(7000, 0), (7000, 10), (15000, 10), (15000, 0)])
 plot_polygon(well_poly, ax = ax, label = 'Ground Water Well',
-            color = 'Red', add_points=False,
+            color = 'White', add_points=False,
+            linestyle = 'dashed',
             zorder = 5)
 ax.legend()
 plt.show()
